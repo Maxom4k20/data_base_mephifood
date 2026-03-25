@@ -33,3 +33,5 @@ class MenuItem(db.Model):
 
     def __repr__(self):
         return f'<MenuItem {self.name} — {self.price}₽>'
+    def toggle_availability(self):
+        self.is_available = not self.is_available
