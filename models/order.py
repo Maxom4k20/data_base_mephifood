@@ -13,7 +13,7 @@ class Order(db.Model):
     pickup_time = db.Column(db.DateTime, nullable=False)
     created_at  = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
     status      = db.Column(db.String(20), nullable=False, default='pending')
-    # Возможные значения status
+    # Возможные значения status:
     # pending   — ожидает подтверждения
     # confirmed — принят в работу
     # ready     — готов к выдаче
