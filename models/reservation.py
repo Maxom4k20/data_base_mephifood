@@ -13,7 +13,7 @@ class Table(db.Model):
     seats     = db.Column(db.Integer, nullable=False)
     is_active = db.Column(db.Boolean, nullable=False, default=True)
 
-    # Связи
+    #Связи
     reservations = db.relationship('Reservation', backref='table', lazy=True)
     
     def __repr__(self):

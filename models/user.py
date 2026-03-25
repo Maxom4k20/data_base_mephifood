@@ -17,7 +17,7 @@ class User(UserMixin, db.Model):
     is_admin     = db.Column(db.Boolean,     default=False)
     created_at   = db.Column(db.DateTime,    default=datetime.utcnow)
 
-    # Связи
+    #Связи
     orders       = db.relationship('Order',       backref='student', lazy=True)
     reservations = db.relationship('Reservation', backref='student', lazy=True)
 
